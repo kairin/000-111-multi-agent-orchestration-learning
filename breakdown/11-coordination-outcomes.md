@@ -44,7 +44,7 @@ applies. This document is the replacement documentation outcome for d5d13/f7f4e;
 it does not independently approve or close their Kanban cards.
 
 Decision provenance: d47aa's explicit delegation and the read-only board snapshot
-at `/home/kkk/.cline/kanban/workspaces/openrig-breakdown/board.json` (local tool state, not in this repository), inspected
+at `~/.cline/kanban/workspaces/openrig-breakdown/board.json` (local tool state, not in this repository), inspected
 on 2026-09-27. In that snapshot, 1f28b's review records acceptance and integration;
 43d5c has a scope correction; f4958 has an explicit integrator-only handoff.
 Board contents are mutable operational evidence, not a versioned source contract.
@@ -64,19 +64,19 @@ commits; citing them does not mean their runtime behavior was demonstrated here.
 
 | Ref | Evidence and relevance |
 |---|---|
-| D1 | `/home/kkk/Apps/openrig-breakdown/breakdown/10-rust-and-node-removal-plan.md:3-20,66-91,119-148` — accepted documentation scope, direct dependency/execution inventory, conditional stages and separation of document acceptance from Gate D. |
-| D2 | `/home/kkk/Apps/openrig-breakdown/breakdown/06-open-questions.md:3-15,17-41` — README answers reconciled; N1–N10 all remain open; answers require owner, date, rationale, scope and acceptance test. |
-| D3 | `/home/kkk/Apps/openrig-breakdown/breakdown/07-review-task-list.md:23-49,51-76` — T2–T5 requirements, blocked T6–T9 and preserved status baseline, not a second queue. |
-| D4 | `/home/kkk/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md:40-95` — five normal/failure journeys, evidence labels, coverage and state-ledger completion conditions. |
-| D5 | `/home/kkk/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md:154-178` — Gates A–D, Node-removal constraints and source-research limits. |
-| D6 | `/home/kkk/Apps/openrig-breakdown/breakdown/08-current-state-evidence.md:64-130,183-281,283-339,412-443` — package/deployment inventory, selected flows, coupling/state table and further research leads. |
-| D7 | `/home/kkk/Apps/openrig-breakdown/breakdown/04-review-method.md:44-65` — verdict/evidence procedure and linked claim groups. |
+| D1 | `~/Apps/openrig-breakdown/breakdown/10-rust-and-node-removal-plan.md:3-20,66-91,119-148` — accepted documentation scope, direct dependency/execution inventory, conditional stages and separation of document acceptance from Gate D. |
+| D2 | `~/Apps/openrig-breakdown/breakdown/06-open-questions.md:3-15,17-41` — README answers reconciled; N1–N10 all remain open; answers require owner, date, rationale, scope and acceptance test. |
+| D3 | `~/Apps/openrig-breakdown/breakdown/07-review-task-list.md:23-49,51-76` — T2–T5 requirements, blocked T6–T9 and preserved status baseline, not a second queue. |
+| D4 | `~/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md:40-95` — five normal/failure journeys, evidence labels, coverage and state-ledger completion conditions. |
+| D5 | `~/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md:154-178` — Gates A–D, Node-removal constraints and source-research limits. |
+| D6 | `~/Apps/openrig-breakdown/breakdown/08-current-state-evidence.md:64-130,183-281,283-339,412-443` — package/deployment inventory, selected flows, coupling/state table and further research leads. |
+| D7 | `~/Apps/openrig-breakdown/breakdown/04-review-method.md:44-65` — verdict/evidence procedure and linked claim groups. |
 
 Current integration evidence, pinned separately to `8bd371a8`:
 
-- `/home/kkk/Apps/openrig-breakdown/breakdown/gemini-review/README.md:39-59,80-113`
+- `~/Apps/openrig-breakdown/breakdown/gemini-review/README.md:39-59,80-113`
   records 24 reconciled verdicts: six `yes`, eighteen `part`, none unreviewed.
-- `/home/kkk/Apps/openrig-breakdown/breakdown/07-review-task-list.md:29-52`
+- `~/Apps/openrig-breakdown/breakdown/07-review-task-list.md:29-52`
   records T2–T4 source-review complete only, T5 incomplete pending owner input,
   T6–T9 blocked and no Gate A–D passed. These current results supersede the
   historical status assertions in D1/D3, not their evidence limits.
@@ -96,14 +96,14 @@ integration establish runtime correctness or complete the wider research gates.
 | 36ea1 | A1–A4, A6–A7, S1, S4 | 8 |
 
 The pages are the individual README files under
-`/home/kkk/Apps/openrig-breakdown/breakdown/gemini-review/claims/`.
+`~/Apps/openrig-breakdown/breakdown/gemini-review/claims/`.
 The union is A1–A8, F1–F11 and S1–S5, with no repeated owner. In particular,
 F4/F5/F9 belong only to a1fa6, and its linked batch contains eight, not seven,
 pages. Combined T2 evidence requires both 43d5c and a1fa6. Preserve the linked
 mechanism conclusions and friction-first review order (D3, D7).
 
 **No duplicate claim cards are justified.** Only f4958 may integrate
-`/home/kkk/Apps/openrig-breakdown/breakdown/gemini-review/README.md`
+`~/Apps/openrig-breakdown/breakdown/gemini-review/README.md`
 under the coordinator handoff. That integration is now accepted in `8bd371a8`;
 future shared updates remain exclusively f4958's responsibility. The result is
 verified from the register and task list, not inferred from a card's column.
@@ -145,7 +145,7 @@ instead of copying or re-reviewing it. Report contradictions to d47aa.
 ### Capability coverage — 662c4
 
 Owned output destination in main; edit the corresponding file in 662c4's own task worktree:
-`/home/kkk/Apps/openrig-breakdown/breakdown/research-capability-inventory.md`.
+`~/Apps/openrig-breakdown/breakdown/research-capability-inventory.md`.
 
 Acceptance:
 
@@ -163,7 +163,7 @@ Acceptance:
 ### Five normal/failure workflow traces — a4d7b
 
 Owned output destination in main; edit the corresponding file in a4d7b's own task worktree:
-`/home/kkk/Apps/openrig-breakdown/breakdown/research-workflow-traces.md`.
+`~/Apps/openrig-breakdown/breakdown/research-workflow-traces.md`.
 
 Acceptance:
 
@@ -180,7 +180,7 @@ Acceptance:
 ### Core state and invariant ledger — c28a2
 
 Owned output destination in main; edit the corresponding file in c28a2's own task worktree:
-`/home/kkk/Apps/openrig-breakdown/breakdown/research-state-invariants.md`.
+`~/Apps/openrig-breakdown/breakdown/research-state-invariants.md`.
 
 Acceptance:
 
@@ -273,9 +273,9 @@ a1fa6 -> c28a2
 
 | Card | Specialist / exclusive output in its own task worktree | Waits on |
 |---|---|---|
-| 662c4 | Capability: corresponding file for `/home/kkk/Apps/openrig-breakdown/breakdown/research-capability-inventory.md` | Accepted 92f0b |
-| a4d7b | Workflows: corresponding file for `/home/kkk/Apps/openrig-breakdown/breakdown/research-workflow-traces.md` | Accepted 92f0b and 662c4 |
-| c28a2 | State: corresponding file for `/home/kkk/Apps/openrig-breakdown/breakdown/research-state-invariants.md` | Accepted 92f0b, a4d7b and a1fa6 |
+| 662c4 | Capability: corresponding file for `~/Apps/openrig-breakdown/breakdown/research-capability-inventory.md` | Accepted 92f0b |
+| a4d7b | Workflows: corresponding file for `~/Apps/openrig-breakdown/breakdown/research-workflow-traces.md` | Accepted 92f0b and 662c4 |
+| c28a2 | State: corresponding file for `~/Apps/openrig-breakdown/breakdown/research-state-invariants.md` | Accepted 92f0b, a4d7b and a1fa6 |
 
 These are main destination paths, not a claim that the output files already
 exist. Specialists edit corresponding files only in their own task worktrees.

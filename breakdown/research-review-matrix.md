@@ -33,24 +33,24 @@ files; they do not assert that the artifact is integrated there.
 
 | ID | Exact path | Inspected commit |
 |---|---|---|
-| C | `/home/kkk/Apps/openrig-breakdown/breakdown/research-capability-inventory.md` | `f287de77243bf81c974915f1c2a2f69136d35330` |
-| W | `/home/kkk/Apps/openrig-breakdown/breakdown/research-workflow-traces.md` | `ddc6cf4d4e08720cfb506002658fb4a371a8d969` |
-| S | `/home/kkk/Apps/openrig-breakdown/breakdown/research-state-invariants.md` | `03f508c53348d4a343c423cd751e7ab74dc706cb` |
-| A | `/home/kkk/Apps/openrig-breakdown/breakdown/11-coordination-outcomes.md` | `aa51d3581825ce286d9dc2b379e21bee92a2a1c6` |
-| H | `/home/kkk/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md` | `aa51d3581825ce286d9dc2b379e21bee92a2a1c6` |
-| E1 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/cli/src/index.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
-| E2 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/rig-teardown.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
-| E3 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/snapshot-capture.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
-| E4 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/queue-repository.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
-| E5 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/event-bus.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
-| E6 | `/home/kkk/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/restore-orchestrator.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| C | `~/Apps/openrig-breakdown/breakdown/research-capability-inventory.md` | `f287de77243bf81c974915f1c2a2f69136d35330` |
+| W | `~/Apps/openrig-breakdown/breakdown/research-workflow-traces.md` | `ddc6cf4d4e08720cfb506002658fb4a371a8d969` |
+| S | `~/Apps/openrig-breakdown/breakdown/research-state-invariants.md` | `03f508c53348d4a343c423cd751e7ab74dc706cb` |
+| A | `~/Apps/openrig-breakdown/breakdown/11-coordination-outcomes.md` | `aa51d3581825ce286d9dc2b379e21bee92a2a1c6` |
+| H | `~/Apps/openrig-breakdown/breakdown/09-adversarial-review-and-research-charter.md` | `aa51d3581825ce286d9dc2b379e21bee92a2a1c6` |
+| E1 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/cli/src/index.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| E2 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/rig-teardown.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| E3 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/snapshot-capture.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| E4 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/queue-repository.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| E5 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/event-bus.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
+| E6 | `~/Apps/openrig-breakdown/archive/openrig-0.5.16-source/packages/daemon/src/domain/restore-orchestrator.ts` | `9db3ed6c406be5c3d9a84720383fcf6b543169e6` |
 
 C extends initial artifact commit `ac5e509375c350ed0cfdef57e47ce9477033ca15`.
 W is a checkpoint object, not the HEAD of the workflow worktree. Its 108 lines
 were byte-identical to the untracked file at
-`/home/kkk/.cline/worktrees/a4d7b/openrig-breakdown/breakdown/research-workflow-traces.md`.
+`~/.cline/worktrees/a4d7b/openrig-breakdown/breakdown/research-workflow-traces.md`.
 S's 157 lines matched its committed task-worktree file at
-`/home/kkk/.cline/worktrees/c28a2/openrig-breakdown/breakdown/research-state-invariants.md`.
+`~/.cline/worktrees/c28a2/openrig-breakdown/breakdown/research-state-invariants.md`.
 Neither availability nor a checkpoint implies acceptance.
 
 **PASS** means the bounded source-research requirement is evidenced.
@@ -162,7 +162,7 @@ PARTIAL rather than being promoted by a successful bounds check.
 ## Gap routing and precise acceptance checks
 
 Task IDs below were read from prompts, not columns, in the mutable snapshot at
-`/home/kkk/.cline/kanban/workspaces/openrig-breakdown/board.json` on 2026-09-27.
+`~/.cline/kanban/workspaces/openrig-breakdown/board.json` on 2026-09-27.
 This is assignment evidence only, not versioned completion evidence. No card is
 created, reassigned or closed here. Local G labels are review findings, not new
 board IDs. Existing specialists retain exclusive artifact ownership.
