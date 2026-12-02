@@ -4,7 +4,7 @@
 
 ## Baseline, authority, and evidence rules
 
-Inspected source and research baseline: **`ea7c268f576ada8434d3dae3e6ac972264910d4c`** (2026-09-27). Worktree: `/home/kkk/.cline/worktrees/c28a2/openrig-breakdown`. Only this document is owned by c28a2. This is source research, not implementation, an owner decision, independent review acceptance, or a Gate A–D result.
+Inspected source and research baseline: **`ea7c268f576ada8434d3dae3e6ac972264910d4c`** (2026-09-27). Worktree: `~/.cline/worktrees/c28a2/openrig-breakdown`. Only this document is owned by c28a2. This is source research, not implementation, an owner decision, independent review acceptance, or a Gate A–D result.
 
 Unless explicitly pinned separately (E59), numbered evidence links below resolve to exact paths and inclusive line ranges at that commit. Their link labels use repository-relative paths; the absolute inspected location is the worktree above plus that path. The previous claim baseline is `9db3ed6c406be5c3d9a84720383fcf6b543169e6`. `git diff` between that baseline and the inspected commit reports no changes under `packages` or `scripts`; older product-source citations can therefore be checked at this pin without silently changing their meaning.
 
@@ -19,7 +19,7 @@ Evidence labels:
 
 ### Prerequisite provenance
 
-The integrated register records the linked A5/F4/S2, A8/F9/S5, F5/S3 conclusions and source-only limits [E01](#e01). Coordination identifies a1fa6's eight-page ownership and the c28a2 acceptance/dependency contract [E02](#e02). A read-only inspection of `/home/kkk/.cline/kanban/workspaces/openrig-breakdown/board.json` on 2026-09-27 additionally found a1fa6's coordinator approval naming integrated commits `3ce80cea2db3e1bcaaf546ede874f3a4b8e36c6f` and `273417729f59cebbebb1cb87c1cb9b859926aacb`. That mutable board testimony is supplementary, not a pinned source guarantee.
+The integrated register records the linked A5/F4/S2, A8/F9/S5, F5/S3 conclusions and source-only limits [E01](#e01). Coordination identifies a1fa6's eight-page ownership and the c28a2 acceptance/dependency contract [E02](#e02). A read-only inspection of `~/.cline/kanban/workspaces/openrig-breakdown/board.json` on 2026-09-27 additionally found a1fa6's coordinator approval naming integrated commits `3ce80cea2db3e1bcaaf546ede874f3a4b8e36c6f` and `273417729f59cebbebb1cb87c1cb9b859926aacb`. That mutable board testimony is supplementary, not a pinned source guarantee.
 
 **Workflow integration evidence (rechecked):** live GitHub PR #6 is merged; its head artifact is `9c5a639eb7b7ec9445e742caf9ca55414308aa2d`, merged by `1568d6b5911c5148e6c3e84715389f1009099c24` at 2026-09-26T22:36:16Z. This corrects the earlier conclusion based only on divergent local `main`. The merged workflow artifact was read and cross-checked [E59](#e59). PR integration establishes an available integrated document, not that every assertion or card criterion passed; its review API reports a COMMENTED review, not an approval. The mutable board still lists a4d7b In Progress. **U0 — card acceptance authority:** next evidence is the coordinator's disposition reconciling that board task with the merged revision. This map does not infer Done from a merge.
 

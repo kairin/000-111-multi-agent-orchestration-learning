@@ -46,7 +46,7 @@ Use the evidence according to its source:
   v0.5.16. Recheck its claims against current source before relying on them.
 
 The requested OpenRig skill router was read at
-`/home/kkk/.agents/skills/openrig-skills/SKILL.md`. Its procedure is
+`~/.agents/skills/openrig-skills/SKILL.md`. Its procedure is
 `rig context list` → select the exact ref → `rig context get`. The router
 command reported that the daemon is stopped. I did not start a daemon. The
 repository copy of the router is
@@ -162,7 +162,7 @@ current.
 
 ### Applicable local instructions
 
-`/home/kkk/Apps/AGENTS.md` applies. It says not to read or activate `.envrc`,
+`~/Apps/AGENTS.md` applies. It says not to read or activate `.envrc`,
 not to expose secrets, to treat child directories as separate projects, and
 not to change Git history or publish without an explicit request. No local
 `AGENTS.md` was found at the repository root or above it. The task requested
